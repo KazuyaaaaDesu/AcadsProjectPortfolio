@@ -19,6 +19,8 @@ import {
   SiFigma,
   SiKrita,
   SiLatex,
+  SiSqlite,
+  
 } from "react-icons/si";
 
 import {
@@ -197,6 +199,11 @@ export const toolData: ToolCategory[] = [
       {
         name: "MySQL",
         icon: SiMysql,
+      },
+
+      {
+        name: "SQLite",
+        icon: SiSqlite,
       },
     ],
   },
